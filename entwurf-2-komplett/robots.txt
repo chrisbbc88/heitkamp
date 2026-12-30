@@ -1,0 +1,6 @@
+# Vorschau: nicht indexieren. Vor dem Livegang ersetzen durch:
+# User-agent: *
+# Allow: /
+# Sitemap: https://www.domain-folgt.example/sitemap.xml
+User-agent: *
+Disallow: /
