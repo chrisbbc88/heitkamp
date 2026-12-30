@@ -330,3 +330,10 @@ a.lkarte .tag{color:var(--m);font-size:14px;font-weight:600}
  .tab td::before{content:attr(data-l);float:left;width:7.6em;margin-left:-8.2em;font-weight:650;color:var(--m);font-size:14px}
  .scroll{overflow-x:visible}
 }
+/* Foto von Tobias und Partnerseiten, 30.12.2026 */
+.port.foto{border:0;padding:0;background:none;display:block;overflow:hidden}
+.port.foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.autor .av.foto{border:0;overflow:hidden}
+.autor .av.foto img{width:64px;height:64px;object-fit:cover}
+.partnerliste{display:flex;flex-direction:column;gap:clamp(24px,3vw,40px)}
+@media(max-width:900px){.port.foto{aspect-ratio:1/1}}
